@@ -1,4 +1,4 @@
-FROM golang:1.18.3
+FROM golang:1.27.5
 
 ARG TOAD_VERSION=0.2.4
 
